@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Royale · Nước hoa hoàng gia</title>
+<meta name="description" content="Maison Royale – bộ sưu tập nước hoa cao cấp lấy cảm hứng từ cung điện hoàng gia. Hương thơm của quyền lực và sự thanh lịch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="crown-wrap">
+    <svg viewBox="0 0 100 70" class="crown" aria-hidden="true">
+      <path d="M8 58 L14 20 L33 38 L50 8 L67 38 L86 20 L92 58 Z" />
+      <circle cx="14" cy="16" r="4"/><circle cx="50" cy="5" r="4"/><circle cx="86" cy="16" r="4"/>
+    </svg>
+    <p>MAISON ROYALE</p>
+    <div class="loader-line"><span></span></div>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Header -->
+<header class="nav" id="nav">
+  <a href="#hero" class="logo">MAISON <span>ROYALE</span></a>
+  <nav class="menu" id="menu">
+    <a href="#heritage">Di sản</a>
+    <a href="#collection">Bộ sưu tập</a>
+    <a href="#signature">Signature</a>
+    <a href="#notes">Tầng hương</a>
+    <a href="#reviews">Cảm nhận</a>
+    <a href="#contact" class="btn-mini">Đặt mua</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Mở menu"><span></span><span></span></button>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="bg-fallback"></div>
+  <img class="hero-img parallax" data-speed="0.25" alt="Chai nước hoa sang trọng"
+       src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=2000&q=80" onerror="this.style.display='none'">
+  <div class="hero-overlay"></div>
+  <canvas id="sparkles"></canvas>
+  <div class="hero-content">
+    <p class="eyebrow reveal">✦ Est. 1887 · Paris ✦</p>
+    <h1 class="hero-title">
+      <span class="line"><span>Hương thơm</span></span>
+      <span class="line"><span>của <em>Hoàng Gia</em></span>
+    </h1>
+    <p class="hero-sub reveal" style="--d:.9s">Mỗi giọt tinh dầu là một câu chuyện về quyền uy, sự thanh lịch<br>và những đêm dạ hội dưới ánh đèn chùm vàng.</p>
+    <div class="hero-cta reveal" style="--d:1.1s">
+      <a href="#collection" class="btn btn-gold">Khám phá bộ sưu tập</a>
+      <a href="#signature" class="btn btn-ghost">Mùi hương Signature</a>
+    </div>
+  </div>
+  <a href="#heritage" class="scroll-hint" aria-label="Cuộn xuống"><span></span>Cuộn</a>
+</section>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Oud Hoàng Gia</span><i>✦</i><span>Hoa Hồng Bulgaria</span><i>✦</i><span>Hổ Phách Vàng</span><i>✦</i><span>Nhài Grasse</span><i>✦</i><span>Gỗ Đàn Hương</span><i>✦</i>
+    <span>Oud Hoàng Gia</span><i>✦</i><span>Hoa Hồng Bulgaria</span><i>✦</i><span>Hổ Phách Vàng</span><i>✦</i><span>Nhài Grasse</span><i>✦</i><span>Gỗ Đàn Hương</span><i>✦</i>
+  </div>
+</div>
+
+<!-- Heritage -->
+<section class="section heritage" id="heritage">
+  <div class="container split">
+    <div class="split-text">
+      <p class="eyebrow reveal">Di sản</p>
+      <h2 class="title reveal">Hơn một thế kỷ<br>phụng sự <em>ngai vàng</em></h2>
+      <div class="divider reveal"><span></span></div>
+      <p class="lead reveal">Từ năm 1887, Maison Royale là nhà điều chế hương chính thức cho các cung đình châu Âu. Mỗi công thức được lưu giữ trong cuốn sổ da bọc vàng, truyền qua bảy thế hệ nghệ nhân.</p>
+      <p class="reveal">Chúng tôi chọn từng cánh hoa vào lúc bình minh, chiết xuất bằng phương pháp enfleurage cổ truyền, rồi ủ trong thùng gỗ sồi suốt 24 tháng. Kết quả là những mùi hương sâu, đậm và lưu luyến như một khúc giao hưởng.</p>
+      <a href="#collection" class="link-gold reveal">Đọc câu chuyện của chúng tôi →</a>
+    </div>
+    <div class="split-img reveal-img">
+      <div class="frame">
+        <img class="parallax-in" alt="Nghệ nhân điều chế nước hoa"
+             src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1000&q=80" onerror="this.style.display='none'">
+      </div>
+      <div class="badge"><b>137</b><span>năm tinh hoa</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat reveal"><b data-count="137">0</b><span>Năm lịch sử</span></div>
+    <div class="stat reveal" style="--d:.15s"><b data-count="42">0</b><span>Quốc gia phân phối</span></div>
+    <div class="stat reveal" style="--d:.3s"><b data-count="12">0</b><span>Bậc thầy điều hương</span></div>
+    <div class="stat reveal" style="--d:.45s"><b data-count="98" data-suffix="%">0</b><span>Khách hàng quay lại</span></div>
+  </div>
+</section>
+
+<!-- Collection -->
+<section class="section collection" id="collection">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Bộ sưu tập</p>
+      <h2 class="title reveal">Bốn <em>vương triều</em> hương thơm</h2>
+      <div class="divider reveal"><span></span></div>
+    </div>
+    <div class="cards">
+      <article class="card reveal tilt">
+        <div class="card-img"><img alt="Reine de Nuit" src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80" onerror="this.style.display='none'"></div>
+        <div class="card-body"><span class="tag">Nữ · Eau de Parfum</span><h3>Reine de Nuit</h3><p>Hoa hồng Bulgaria, nhài và vanilla Tahiti — nữ hoàng của đêm dạ hội.</p><div class="price">2.850.000đ</div></div>
+      </article>
+      <article class="card reveal tilt" style="--d:.15s">
+        <div class="card-img"><img alt="Roi Soleil" src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80" onerror="this.style.display='none'"></div>
+        <div class="card-body"><span class="tag">Nam · Parfum</span><h3>Roi Soleil</h3><p>Cam bergamot, tiêu hồng và gỗ tuyết tùng — uy nghi như vị vua mặt trời.</p><div class="price">3.200.000đ</div></div>
+      </article>
+      <article class="card reveal tilt" style="--d:.3s">
+        <div class="card-img"><img alt="Or Impérial" src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=800&q=80" onerror="this.style.display='none'"></div>
+        <div class="card-body"><span class="tag">Unisex · Extrait</span><h3>Or Impérial</h3><p>Oud, hổ phách và nghệ tây — ánh vàng ấm áp trong từng nhịp thở.</p><div class="price">4.600.000đ</div></div>
+      </article>
+      <article class="card reveal tilt" style="--d:.45s">
+        <div class="card-img"><img alt="Jardin Royal" src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=800&q=80" onerror="this.style.display='none'"></div>
+        <div class="card-body"><span class="tag">Unisex · Eau de Parfum</span><h3>Jardin Royal</h3><p>Lá violet, trà trắng và xạ hương — khu vườn bí mật của hoàng cung.</p><div class="price">2.650.000đ</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Signature (full-bleed, text over image) -->
+<section class="signature" id="signature">
+  <div class="bg-fallback"></div>
+  <img class="sig-img parallax" data-speed="0.18" alt="Or Impérial Signature"
+       src="https://images.unsplash.com/photo-1588405748880-12d1d2a59d75?auto=format&fit=crop&w=2000&q=80" onerror="this.style.display='none'">
+  <div class="sig-overlay"></div>
+  <div class="sig-content">
+    <p class="eyebrow reveal">Signature Edition</p>
+    <h2 class="sig-title reveal">Or Impérial</h2>
+    <p class="reveal">Chai pha lê thổi tay, nắp mạ vàng 24K, mỗi sản phẩm được đánh số riêng.<br>Chỉ 1.887 chai trên toàn thế giới.</p>
+    <div class="sig-meta reveal">
+      <div><b>100ml</b><span>Extrait de Parfum</span></div>
+      <div><b>24K</b><span>Nắp mạ vàng</span></div>
+      <div><b>12h+</b><span>Lưu hương</span></div>
+    </div>
+    <a href="#contact" class="btn btn-gold reveal">Sở hữu ngay</a>
+  </div>
+</section>
+
+<!-- Notes -->
+<section class="section notes" id="notes">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Tầng hương</p>
+      <h2 class="title reveal">Hành trình <em>ba chương</em></h2>
+      <div class="divider reveal"><span></span></div>
+    </div>
+    <div class="notes-grid">
+      <div class="note reveal"><span class="num">I</span><h3>Hương đầu</h3><small>0 – 30 phút</small><p>Cam bergamot Calabria, tiêu hồng và nghệ tây mở ra như tiếng kèn chào đón.</p></div>
+      <div class="note reveal" style="--d:.2s"><span class="num">II</span><h3>Hương giữa</h3><small>30 phút – 4 giờ</small><p>Hoa hồng Damask, nhài Grasse và iris quyện thành trái tim đầy quyến rũ.</p></div>
+      <div class="note reveal" style="--d:.4s"><span class="num">III</span><h3>Hương cuối</h3><small>4 giờ trở đi</small><p>Oud, hổ phách, vanilla và gỗ đàn hương để lại dư vị vương giả lưu mãi.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery">
+  <div class="gal-item reveal-img"><img alt="" src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'"><span>Atelier</span></div>
+  <div class="gal-item reveal-img" style="--d:.15s"><img alt="" src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'"><span>Nguyên liệu</span></div>
+  <div class="gal-item reveal-img" style="--d:.3s"><img alt="" src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'"><span>Pha lê</span></div>
+</section>
+
+<!-- Reviews -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Cảm nhận</p>
+      <h2 class="title reveal">Lời <em>tri ân</em> từ quý khách</h2>
+      <div class="divider reveal"><span></span></div>
+    </div>
+    <div class="slider reveal" id="slider">
+      <div class="slides">
+        <blockquote class="slide active"><p>“Tôi đã dùng nhiều thương hiệu, nhưng Reine de Nuit khiến mọi người quay lại hỏi tên mùi hương. Sang trọng mà không phô trương.”</p><cite>— Ngọc Anh, Nhà thiết kế</cite></blockquote>
+        <blockquote class="slide"><p>“Roi Soleil lưu hương cả ngày dài. Mở hộp ra như bước vào một buổi yến tiệc hoàng gia.”</p><cite>— Minh Quân, Doanh nhân</cite></blockquote>
+        <blockquote class="slide"><p>“Or Impérial là món quà hoàn hảo. Chiếc chai nắp vàng khiến người nhận xúc động thật sự.”</p><cite>— Thu Hà, Nhà sưu tầm</cite></blockquote>
+      </div>
+      <div class="dots" id="dots"><button class="on" aria-label="1"></button><button aria-label="2"></button><button aria-label="3"></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / CTA -->
+<section class="cta" id="contact">
+  <div class="bg-fallback"></div>
+  <img class="cta-img parallax" data-speed="0.15" alt="" src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=2000&q=80&sat=-100" onerror="this.style.display='none'">
+  <div class="cta-overlay"></div>
+  <div class="cta-box reveal">
+    <p class="eyebrow">Đặc quyền Hoàng gia</p>
+    <h2 class="title">Nhận <em>mẫu thử</em> miễn phí</h2>
+    <p>Đăng ký để nhận bộ mẫu thử 4 hương và ưu đãi 15% cho đơn hàng đầu tiên.</p>
+    <form class="form" id="form">
+      <input type="email" id="email" placeholder="Địa chỉ email của quý khách" required>
+      <button type="submit" class="btn btn-gold">Đăng ký</button>
+    </form>
+    <p class="form-msg" id="formMsg"></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div><a href="#hero" class="logo">MAISON <span>ROYALE</span></a><p>Hương thơm của quyền lực<br>và sự thanh lịch vượt thời gian.</p></div>
+    <div><h4>Khám phá</h4><a href="#heritage">Di sản</a><a href="#collection">Bộ sưu tập</a><a href="#notes">Tầng hương</a></div>
+    <div><h4>Hỗ trợ</h4><a href="#contact">Liên hệ</a><a href="#contact">Giao hàng</a><a href="#contact">Đổi trả</a></div>
+    <div><h4>Cửa hàng</h4><p>12 Đồng Khởi, Quận 1<br>TP. Hồ Chí Minh<br>+84 28 3822 8888</p></div>
+  </div>
+  <div class="copy">© 2026 Maison Royale. Bảo lưu mọi quyền. · Ảnh: Unsplash</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Lên đầu trang">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
